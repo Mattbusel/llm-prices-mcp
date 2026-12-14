@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "llm-prices": {
+      "url": "https://prices.tensorust.com/mcp"
+    }
+  }
+}
