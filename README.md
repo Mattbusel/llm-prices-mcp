@@ -7,7 +7,7 @@ Hosted MCP server (Streamable HTTP) from Tensorust LLC. Nothing to install: poin
 **Endpoint:** `https://prices.tensorust.com/mcp`
 **One-click install (Claude, Cursor, VS Code, Windsurf):** https://tools.tensorust.com/mcp#llm-prices
 **Official MCP Registry:** `com.tensorust/llm-prices`
-**Plans and keys:** https://prices.tensorust.com/?channel=mcp-github
+**Plans and keys:** https://prices.tensorust.com/?channel=mcp-github · [Start Pro](https://prices.tensorust.com/checkout?plan=pro&channel=mcp-github)
 
 ## Install
 
